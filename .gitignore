@@ -1,0 +1,12 @@
+# Ignore everything
+/*
+
+# Allow only these specific files
+!docker-compose.yml
+!.gitignore
+!README.md
+
+# Explicitly ensure .env and data are NEVER pushed
+.env
+mysql_data/
+wordpress_data/
